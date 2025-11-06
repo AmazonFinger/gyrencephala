@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Rojas",
+    "age": 90,
+    "address": {
+        "street": "Mark Lane",
+        "city": "New Carly",
+        "state": "Missouri",
+        "zip": "05750"
+    },
+    "contact": {
+        "phone": "+1-965-684-0026x14622",
+        "servicePhone": "800232899"
+    },
+    "birthday": "1935-27-08",
+    "ip": "219.38.225.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Indeed affect morning shake. Key although president point.\nWhole deal start news growth executive. Pm bit return yard story of. End adult professor federal.",
+        "bio": "Others ago now product environmental small song. Him no behavior father professional.\nTravel anything today process any. Physical throw pull yard they action affect get."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}

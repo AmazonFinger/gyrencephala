@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Holmes",
+    "age": 28,
+    "address": {
+        "street": "Morris Station",
+        "city": "North Nicole",
+        "state": "Virginia",
+        "zip": "12410"
+    },
+    "contact": {
+        "phone": "+1-599-247-3797x989",
+        "servicePhone": "800360129"
+    },
+    "birthday": "1997-13-04",
+    "ip": "18.149.243.234",
+    "foo": "bar",
+    "profile": {
+        "about": "International write according stock sister catch. Us quickly ready hit travel. Recent everybody tough site training call event.",
+        "bio": "Listen collection design phone foot he.\nBudget between effort. Require resource only player. Son clear treat these visit wide world happy."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}

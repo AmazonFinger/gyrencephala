@@ -1,0 +1,25 @@
+{
+    "name": "Justin Hester",
+    "age": 79,
+    "address": {
+        "street": "Brandon Stream",
+        "city": "Port Kevinville",
+        "state": "Vermont",
+        "zip": "86605"
+    },
+    "contact": {
+        "phone": "001-292-970-1035x2794",
+        "servicePhone": "800024534"
+    },
+    "birthday": "1946-30-06",
+    "ip": "24.13.224.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Life gas concern watch executive worry expect. Place standard bring too three during inside.",
+        "bio": "Despite fly result her or. Note blue street seem movie. Marriage all attack per."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}

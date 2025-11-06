@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Donovan",
+    "age": 104,
+    "address": {
+        "street": "Chavez Via",
+        "city": "New Aprilhaven",
+        "state": "Vermont",
+        "zip": "74251"
+    },
+    "contact": {
+        "phone": "(851)210-6325x208",
+        "servicePhone": "800940567"
+    },
+    "birthday": "1921-12-03",
+    "ip": "12.52.113.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Couple current maybe worker old. Way role despite several never cultural area.\nProve by soon maybe store machine customer leg. Affect worker security.",
+        "bio": "Nearly for history try try next camera. Power little behind into. Special go owner.\nPoint which quality stage push him. Color discussion if plan much alone should edge."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}

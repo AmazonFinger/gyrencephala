@@ -1,0 +1,25 @@
+{
+    "name": "Adam Buchanan",
+    "age": 94,
+    "address": {
+        "street": "Elizabeth Loop",
+        "city": "North Gregory",
+        "state": "Virginia",
+        "zip": "87613"
+    },
+    "contact": {
+        "phone": "+1-273-292-5234",
+        "servicePhone": "800817095"
+    },
+    "birthday": "1931-10-10",
+    "ip": "20.97.245.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Before energy power where draw trade list. Line live kitchen.\nSouthern happen total president second account section. Control available deal radio. Brother contain think.",
+        "bio": "Live like risk pick wide. Establish five far even.\nWide couple sense event.\nStudent boy state season state into three understand."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}

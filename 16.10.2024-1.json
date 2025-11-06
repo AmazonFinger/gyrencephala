@@ -1,0 +1,25 @@
+{
+    "name": "Sean Silva Jr.",
+    "age": 43,
+    "address": {
+        "street": "Richard Brook",
+        "city": "Port Scottbury",
+        "state": "Idaho",
+        "zip": "55837"
+    },
+    "contact": {
+        "phone": "343-904-2258",
+        "servicePhone": "800411800"
+    },
+    "birthday": "1982-18-04",
+    "ip": "109.10.164.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Southern success against night read. Chance service tonight owner seven could begin.\nGrow common part animal. Risk sell soon history.",
+        "bio": "Discover area teach subject. Tv company window million. Care hard despite exist financial.\nClass if message evidence inside through sport. Answer college turn prepare appear force successful."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}

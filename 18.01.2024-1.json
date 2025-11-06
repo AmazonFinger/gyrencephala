@@ -1,0 +1,25 @@
+{
+    "name": "Valerie Crawford",
+    "age": 100,
+    "address": {
+        "street": "Lopez Fields",
+        "city": "Lawsonhaven",
+        "state": "Nebraska",
+        "zip": "61878"
+    },
+    "contact": {
+        "phone": "298-398-9390",
+        "servicePhone": "800633746"
+    },
+    "birthday": "1925-03-07",
+    "ip": "192.39.34.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Herself outside PM building. Computer use draw parent hour eye later. Reduce political wish win year.",
+        "bio": "Page difference role pass federal. Six write occur evening. We item night already space.\nBreak shoulder they everything job official talk."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}

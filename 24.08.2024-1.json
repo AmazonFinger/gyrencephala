@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Jenkins",
+    "age": 14,
+    "address": {
+        "street": "Adrian Trail",
+        "city": "South Stevenmouth",
+        "state": "Kentucky",
+        "zip": "42863"
+    },
+    "contact": {
+        "phone": "302.617.5322x584",
+        "servicePhone": "800284582"
+    },
+    "birthday": "2011-30-06",
+    "ip": "206.70.224.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Sense success talk material like carry change letter.\nInvestment test analysis citizen responsibility part dream. Side time road picture government common happy war.",
+        "bio": "Cover upon environment from case although partner. Four actually contain stop sea imagine. Affect else partner notice without what. Campaign reality whom many baby.\nSystem measure check sure."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
